@@ -30,8 +30,32 @@ info:
 import { Image } from 'astro:assets';
 import post1 from '../assets/VaniaKit/Gantt-chart.png'
 import post2 from '../assets/VaniaKit/Tasks.png'
+import post3 from '../assets/VaniaKit/Ai-pathfinding.png'
+import post4 from '../assets/VaniaKit/Ai-Code-FindNewPath.png'
+import post5 from '../assets/VaniaKit/Ai-Code-While-Loop.png'
 
 VaniaKit is a Metroidvania toolkit that I made in Unity which uses modern systems present in Unity 6 such as the new input system. It's built to help make building Metroidvania games easier for students and less experienced programmers. It was part of my final year project where I scored over 70%. I focused on the coding while sprites and sounds were sourced from external sources. 
+
+# Systems and code used
+
+## Enemy Ai 
+I created a full enemy ai system where developers could choose to implement either a patrol based enemy ai which will go from one point to another in a straight or an enemy with A* pathfinding which works similar to the flying enemies in Hollow Knight.
+
+
+<Image style="margin-top:0px" src={post3} alt="Image showing ai heading towards a target" class="IntervalImages"   loading="lazy"/>
+This code implements the A* pathfidning algorithm that I wrote during my games ai at University and modified it for use on a 2d game rather than a 3d game
+<Image style="margin-top:0px" src={post4} alt="Code snippit"   loading="lazy"/>
+<br/>
+<Image style="margin-top:0px" src={post5} alt="Code snippit" class="IntervalImages"   loading="lazy"/>
+
+## Save System 
+## Player 
+## Map Map Manager and Fast Travel 
+The map management system aims to achieve the following 
+- Be good
+
+## Inventory
+## Diaglogue
 
 ## Planning tools
 I set up a plan on what systems I would build and the deadline to get these tools finished
@@ -40,7 +64,7 @@ I set up a plan on what systems I would build and the deadline to get these tool
   	overflow: hidden;
   	display: flex;
     margin-bottom:5px">
-<Image style="margin-right:5px" src={post1} alt="Nextcloud Login Screen" class="IntervalImages"   loading="lazy"/>
-<Image style="margin-top:0px" src={post2} alt="Immich Login Screen" class="IntervalImages"   loading="lazy"/>
+<Image style="margin-right:5px" src={post1} alt="Gantt chart" class="IntervalImages"   loading="lazy"/>
+<Image style="margin-top:0px" src={post2} alt="List of tasks to do" class="IntervalImages"   loading="lazy"/>
 </div>
 
