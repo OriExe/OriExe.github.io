@@ -33,8 +33,11 @@ import post2 from '../assets/VaniaKit/Tasks.png'
 import post3 from '../assets/VaniaKit/Ai-pathfinding.png'
 import post4 from '../assets/VaniaKit/Ai-Code-FindNewPath.png'
 import post5 from '../assets/VaniaKit/Ai-Code-While-Loop.png'
+import post6 from '../assets/VaniaKit/VanitKit-SaveFiles.png'
+import post7 from '../assets/VaniaKit/Jsondata.png'
+import post8 from '../assets/VaniaKit/SaveFilemenu.png'
 
-VaniaKit is a Metroidvania toolkit that I made in Unity which uses modern systems present in Unity 6 such as the new input system. It's built to help make building Metroidvania games easier for students and less experienced programmers. It was part of my final year project where I scored over 70%. I focused on the coding while sprites and sounds were sourced from external sources. 
+VaniaKit is a Metroidvania toolkit that I made in Unity which uses modern systems present in Unity 6 such as the new input system. It's built to help make building Metroidvania games easier for students and less experienced programmers. It was part of my final year project where I scored over 70%. I focused on the coding while sprites and sounds were sourced from external sources.  
 
 # Systems and code used
 
@@ -49,13 +52,25 @@ This code implements the A* pathfidning algorithm that I wrote during my games a
 <Image style="margin-top:0px" src={post5} alt="Code snippit" class="IntervalImages"   loading="lazy"/>
 
 ## Save System 
+Save data gets stored in json files with each json file containing all the data for a  player's game session. This is what allows the toolkit to create multiple different save files that players can load into similar to what's >in hollow knight 
+<Image style="margin-top:0px" src={post6} alt="Json files that contain save data" class="IntervalImages"   loading="lazy"/>
+Each json save file contains data of the player's inventory, bosses they've defeated, chests they've opened, fast travel points they have access to and their last checkpint. Developers can also add more save data classes into the system to better customise it to their needs in order to add their own data.
+<Image style="margin-top:0px" src={post7} alt="Json files that contain save data" class="IntervalImages"   loading="lazy"/>
 ## Player 
+The player comes with a variable jump height that allows the player and utilises the cinamachine camera for the camera logic 
 ## Map Map Manager and Fast Travel 
-The map management system aims to achieve the following 
-- Be good
+These allow for the player to travel to different points of the map which will then load the repsctive room that's assigned to the entry point such as a door.
+If the player enters a cave in then the map management system will unload the room there're in, load the next room and also teleport the player to the respective place. 
+
+This is the same with the fast travel system, with the  different being that the player can only teleport to other fast travel points they have already found and that they can select what fast travel point to teleport to through a menu. 
 
 ## Inventory
+The inventory utilises the unity addressables system in order to save the player's inventory into a json file as it allows for the prefabs to be loaded into the player's inventory easily. 
 ## Diaglogue
+I created a class that allows for 2 way communication between the player and the npc there're talking to. The system is built off a 2d array that holds diffrent conversations the player could be having with the npc. The system is designed to be customisable with developers being able to add their own ui on top of it while being easy to use.
+
+## Event based system
+Develoers can have actions trigger based one events that happen in their game, such as when a player lands on the floor they can have confetti appear on the floor. Or when an enemy dies, they can have the enemy drop coins.
 
 ## Planning tools
 I set up a plan on what systems I would build and the deadline to get these tools finished
