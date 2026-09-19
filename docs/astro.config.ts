@@ -17,7 +17,7 @@ const config = defineConfig({
 		mdx(),
 		sitemap(),
 		spectre({
-			name: "Azam",
+			name: "Azam Farooqui",
 			openGraph: {
 				home: {
 					title: "Azam's Portfolio",
@@ -25,7 +25,7 @@ const config = defineConfig({
 				},
 				blog: {
 					title: "Blog",
-					description: "News and guides for Spectre.",
+					description: "",
 				},
 				projects: {
 					title: "Projects",

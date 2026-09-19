@@ -3,7 +3,7 @@ import "../styles/index.css";
 
 import { getCollection, getEntry, render } from "astro:content";
 import { name, openGraph } from "spectre:globals";
-import ProfilePicture from "../assets/pfp.png";
+import ProfilePicture from "../content/assets/Robot.png";
 import Card from "../components/Card.astro";
 import Icon from "../components/Icon.astro";
 import ImageGlow from "../components/ImageGlow.astro";
@@ -71,7 +71,7 @@ const { Content: About } = await render(about!);
 				<Skills type = "lucide" name="Unity" icon="gamepad-directional" backgroundColour="grey" />
 				<Skills type = "lucide" name="Vue.js" icon="globe-check" backgroundColour="#42b883" />
 				<Skills type = "lucide" name="C++" icon="code" backgroundColour="#659bd3" />
-				<Skills type = "lucide" name="Python" icon="code" backgroundColour="#3772a3"/>
+				<Skills type = "lucide" name="Python" icon="code" backgroundColour="#e4c45a"/>
 				<Skills type = "lucide" name="Unreal Engine" icon="gamepad-directional" backgroundColour="light gray"/>
 			</div>
 		</Card>
